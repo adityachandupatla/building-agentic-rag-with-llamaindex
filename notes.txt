@@ -1,0 +1,16 @@
+
+Router Engine is the key subsystem of LlamaIndex
+
+Tool Calling: Enables LLMs to interact with external environments through a dynamic interface where tool calling not only helps choosing the appropriate tool but also infer necessary arguments for execution
+
+Agent in LlamaIndex:
+
+	AgentRunner: Orchestrates agent's tasks; takes following inputs
+		- AgentState - mapping from task_id to taskstate (i.e. completed steps, step queue, etc)
+		- Memory - conversation memory
+
+	AgentWorker: Task reasoning and execution
+		- Tools - vector tool, summary tool, etc
+		- LLM - LLM to use
+
+
